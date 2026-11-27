@@ -1,0 +1,42 @@
+category: szjqr
+product_id: s0y3r6iu
+device_name: Fingerbot
+model_name: s0y3r6iu
+
+entities:
+  button:
+    - dp_id: 1
+      translation_key: push
+      press_value: true
+      icon: mdi:gesture-tap-button
+
+  number:
+    - dp_id: 3
+      translation_key: hold_time
+      min_value: 0
+      max_value: 10
+      step: 1
+      mode: box
+      unit: s
+      icon: mdi:timer
+      entity_category: config
+
+    - dp_id: 5
+      translation_key: down_position
+      min_value: 50
+      max_value: 100
+      step: 1
+      mode: box
+      unit: "%"
+      icon: mdi:arrow-down-bold
+      entity_category: config
+
+    - dp_id: 6
+      translation_key: up_position
+      min_value: 0
+      max_value: 50
+      step: 1
+      mode: box
+      unit: "%"
+      icon: mdi:arrow-up-bold
+      entity_category: config

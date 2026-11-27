@@ -12,6 +12,7 @@ Entities require matching reported types at platform setup. These subsets are **
 ## Fingerbots (category_id `szjqr`)
 
 - **Fingerbot** (product_ids `ltak7e1p`, `y6kttvd6`, `yrnk7mnn`, `nvr2rocq`, `bnt7wajf`, `rvdceqjh`, `5xhbk964`): original device, powered by CR2 battery.
+- **Fingerbot** (product_id `s0y3r6iu`, experimental): push button (DP 1), hold time (DP 3), and down/up positions (DPs 5/6). Hardware verification is pending.
 - **Fingerbot Plus** (product_ids `blliqpsj`, `ndvkgsrm`, `yiihr7zh`, `neq16kgd`, `6jcvqwh0`, `riecov42`, `h8kdwywx`): has sensor button for manual control and program support.
 - **CubeTouch 1s** (product_id `3yqdo5yt`): built-in battery with USB type C charging.
 - **CubeTouch II** (product_id `xhf790if`): built-in battery with USB type C charging.
